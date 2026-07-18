@@ -2,8 +2,6 @@ package uce.com.rg.application.service;
 
 import java.util.List;
 
-import com.arjuna.ats.internal.jdbc.drivers.modifiers.list;
-
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.inject.Inject;
 import jakarta.transaction.Transactional;
